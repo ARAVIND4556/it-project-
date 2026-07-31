@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - IT Tech Constitution</title>
+  <meta name="description" content="Log in to access your coding classroom modules and sandbox tools.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- React.js Loading Screen Container -->
+  <div id="react-loader-root"></div>
+
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span>📜</span> IT Tech Constitution
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="members.html">Members</a></li>
+      <li><a href="classroom.html">Classroom</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="active">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Login Container -->
+  <main class="login-container">
+    <div class="login-card glass-panel">
+      <h2>Access Classroom</h2>
+      <p>Log in using authorized credentials</p>
+
+      <div class="form-alert" id="login-alert"></div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label for="role">Select Portal Role</label>
+          <select id="role" name="role" class="form-control" required style="background-color: var(--bg-secondary); color: #fff;">
+            <option value="student" selected>Student Portal</option>
+            <option value="staff">Staff / Faculty Portal</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" class="form-control" placeholder="e.g. student or staff" required autocomplete="username">
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" class="form-control" placeholder="e.g. student123 or staff123" required autocomplete="current-password">
+        </div>
+
+        <div style="margin: 0.5rem 0 1.5rem 0; font-size: 0.82rem; color: var(--text-muted); text-align: left; line-height: 1.4;">
+          🔑 Demo Student: <strong>student</strong> / <strong>student123</strong><br>
+          🔑 Demo Staff: <strong>staff</strong> / <strong>staff123</strong>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width: 100%;">Authenticate</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 IT Tech Constitution Academy. All Rights Reserved.</p>
+    <ul class="footer-links">
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Support</a></li>
+      <li><a href="classroom.html">Classroom Sandbox</a></li>
+    </ul>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <!-- React.js Loader CDN Dependency and Component Script -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="js/react-loader.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Members Directory - IT Tech Constitution</title>
+  <meta name="description" content="View the list of faculty members and student leaders governing the IT Tech Constitution.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+    .filter-btn {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: var(--transition-smooth);
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--accent-purple);
+      color: #fff;
+      border-color: var(--accent-purple);
+      box-shadow: var(--shadow-neon);
+    }
+    .member-card {
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+    .member-avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-purple) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      border: 3px solid var(--border-color);
+      box-shadow: var(--shadow-neon-blue);
+    }
+    .member-role {
+      font-size: 0.85rem;
+      color: var(--accent-blue);
+      text-transform: uppercase;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.8rem;
+    }
+    .member-specialty {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-top: 0.8rem;
+      border-top: 1px solid var(--border-color);
+      padding-top: 0.8rem;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <!-- React.js Loading Screen Container -->
+  <div id="react-loader-root"></div>
+
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span>📜</span> IT Tech Constitution
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="members.html" class="active">Members</a></li>
+      <li><a href="classroom.html">Classroom</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Members Hero Section -->
+  <header class="container hero" style="padding-bottom: 2rem;">
+    <div class="badge">Directory Matrix</div>
+    <h1>Constitutional <span class="gradient-text">Members</span></h1>
+    <p style="margin-bottom: 0;">Meet the elite instructors and student representatives who lead the programming cohorts and support logic development.</p>
+  </header>
+
+  <!-- Members Main Content -->
+  <main class="container" style="padding-top: 0;">
+    
+    <!-- Filter Controls -->
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterMembers('all')">All Members</button>
+      <button class="filter-btn" onclick="filterMembers('faculty')">Faculty</button>
+      <button class="filter-btn" onclick="filterMembers('students')">Students</button>
+    </div>
+
+    <!-- Members Grid -->
+    <div class="grid-3" id="member-grid">
+      
+      <!-- Faculty 1 -->
+      <div class="card glass-panel member-card" data-role="faculty">
+        <div class="member-avatar">👩‍🏫</div>
+        <div class="member-role">Founder / Director</div>
+        <h3>Dr. Ada Lovelace</h3>
+        <p>Coordinates foundational logic patterns and curriculum definitions.</p>
+        <div class="member-specialty">
+          <strong>Specialty:</strong> Python Scripting & Logic
+        </div>
+      </div>
+
+      <!-- Faculty 2 -->
+      <div class="card glass-panel member-card" data-role="faculty">
+        <div class="member-avatar">👨‍💻</div>
+        <div class="member-role">Chief Architect</div>
+        <h3>Prof. Alan Turing</h3>
+        <p>Architect of high-speed servers, database indices, and memory states.</p>
+        <div class="member-specialty">
+          <strong>Specialty:</strong> Node.js & Algorithms
+        </div>
+      </div>
+
+      <!-- Faculty 3 -->
+      <div class="card glass-panel member-card" data-role="faculty">
+        <div class="member-avatar">👩‍💻</div>
+        <div class="member-role">Lead Web Instructor</div>
+        <h3>Grace Hopper</h3>
+        <p>Manages compiler modules, database configurations, and PHP backends.</p>
+        <div class="member-specialty">
+          <strong>Specialty:</strong> PHP & DB Integrity
+        </div>
+      </div>
+
+      <!-- Student 1 -->
+      <div class="card glass-panel member-card" data-role="students">
+        <div class="member-avatar">🧑‍🎓</div>
+        <div class="member-role">Student Leader</div>
+        <h3>Alice Chen</h3>
+        <p>Lead assistant coordinating frontend UI design and client layouts.</p>
+        <div class="member-specialty">
+          <strong>Specialty:</strong> HTML, CSS & JavaScript
+        </div>
+      </div>
+
+      <!-- Student 2 -->
+      <div class="card glass-panel member-card" data-role="students">
+        <div class="member-avatar">👨‍🎓</div>
+        <div class="member-role">Student Representative</div>
+        <h3>Bob Patel</h3>
+        <p>Supports laboratory sandbox queries and background script runs.</p>
+        <div class="member-specialty">
+          <strong>Specialty:</strong> Backend APIs & Security
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 IT Tech Constitution Academy. All Rights Reserved.</p>
+    <ul class="footer-links">
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Support</a></li>
+      <li><a href="classroom.html">Classroom Sandbox</a></li>
+    </ul>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      loadMembersFromDatabase();
+    });
+
+    async function loadMembersFromDatabase() {
+      try {
+        const response = await fetch('/api/members');
+        if (!response.ok) throw new Error('API offline');
+        const members = await response.json();
+        
+        const grid = document.getElementById('member-grid');
+        if (members && members.length > 0) {
+          grid.innerHTML = ''; // Clear fallback cards
+          
+          members.forEach(member => {
+            const card = document.createElement('div');
+            card.className = 'card glass-panel member-card';
+            card.setAttribute('data-role', member.role);
+            
+            card.innerHTML = `
+              <div class="member-avatar">${member.avatar}</div>
+              <div class="member-role">${member.title}</div>
+              <h3>${member.name}</h3>
+              <p>${member.description}</p>
+              <div class="member-specialty">
+                <strong>Specialty:</strong> ${member.specialty}
+              </div>
+            `;
+            grid.appendChild(card);
+          });
+        }
+      } catch (err) {
+        console.warn('Could not connect to SQL Database API. Displaying static fallback layout.', err);
+      }
+    }
+
+    // Member Filtering logic
+    function filterMembers(role) {
+      // Update active button state
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach(btn => {
+        if (btn.getAttribute('onclick').includes(role)) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+      });
+
+      // Filter cards
+      const cards = document.querySelectorAll('.member-card');
+      cards.forEach(card => {
+        if (role === 'all' || card.getAttribute('data-role') === role) {
+          card.style.display = 'flex';
+          card.style.opacity = '0';
+          setTimeout(() => {
+            card.style.opacity = '1';
+          }, 50);
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+  <!-- React.js Loader CDN Dependency and Component Script -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="js/react-loader.js"></script>
+</body>
+</html>

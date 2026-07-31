@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - IT Tech Constitution</title>
+  <meta name="description" content="Reach out to the IT Tech Constitution Academy with questions, inquiries, or sandbox support.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- React.js Loading Screen Container -->
+  <div id="react-loader-root"></div>
+
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span>📜</span> IT Tech Constitution
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="members.html">Members</a></li>
+      <li><a href="classroom.html">Classroom</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="login.html" class="btn-login">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Contact main container -->
+  <main class="container">
+    <div class="contact-grid">
+      
+      <!-- Contact Info Panel -->
+      <div class="contact-info">
+        <div class="badge">Get in Touch</div>
+        <h2>Connect With the <br><span class="gradient-text">Constitution Academy</span></h2>
+        <p>Have questions about the Python code runner, curriculum structure, or registration? Fill out the form or reach us through direct channels.</p>
+        
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="detail-icon">✉️</div>
+            <div class="detail-text">
+              <h4>Email Support</h4>
+              <p>constitution@techacademy.org</p>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="detail-icon">📍</div>
+            <div class="detail-text">
+              <h4>Headquarters</h4>
+              <p>101 Binary Blvd, Silicon Valley, CA</p>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="detail-icon">🕒</div>
+            <div class="detail-text">
+              <h4>Classroom Hours</h4>
+              <p>Monday - Friday: 09:00 - 18:00 UTC</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="glass-panel contact-form-panel">
+        <div class="form-alert" id="form-status"></div>
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Your Email Address</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="name@domain.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Inquiry Subject</label>
+            <select id="subject" name="subject" class="form-control" required style="background-color: var(--bg-secondary); color: #fff;">
+              <option value="" disabled selected>Select an option</option>
+              <option value="admissions">Course Admissions</option>
+              <option value="sandbox">Sandbox & Python Runner Help</option>
+              <option value="general">General Questions</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Detailed Message</label>
+            <textarea id="message" name="message" class="form-control" placeholder="How can we help your coding journey?" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">Send Inquiry</button>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 IT Tech Constitution Academy. All Rights Reserved.</p>
+    <ul class="footer-links">
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Support</a></li>
+      <li><a href="classroom.html">Classroom Sandbox</a></li>
+    </ul>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <!-- React.js Loader CDN Dependency and Component Script -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="js/react-loader.js"></script>
+</body>
+</html>

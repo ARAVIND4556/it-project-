@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classroom Sandbox - IT Tech Constitution</title>
+  <meta name="description" content="Interactive classroom learning with integrated sandbox coding environment running live execution.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- React.js Loading Screen Container -->
+  <div id="react-loader-root"></div>
+
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span>📜</span> IT Tech Constitution
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="members.html">Members</a></li>
+      <li><a href="classroom.html" class="active">Classroom</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="btn-login" id="nav-login-btn">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Classroom Grid Layout -->
+  <div class="classroom-container">
+    
+    <!-- Sidebar Course Selector -->
+    <aside class="classroom-sidebar glass-panel">
+      <h3 style="margin-bottom: 0.8rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; font-size: 1.2rem;">Modules</h3>
+      
+      <div class="module-item active" data-module="python-basics">
+        <h4>Basics <span class="module-tag">Python</span></h4>
+        <p>Variables, printing, operations</p>
+      </div>
+
+      <div class="module-item" data-module="python-controls">
+        <h4>Control Flow <span class="module-tag">Python</span></h4>
+        <p>If statements, loops, logic</p>
+      </div>
+
+      <div class="module-item" data-module="frontend-dom">
+        <h4>Web Interfaces <span class="module-tag">Frontend</span></h4>
+        <p>HTML elements, CSS, and JS</p>
+      </div>
+
+      <div class="module-item" data-module="backend-node">
+        <h4>API Control <span class="module-tag advanced">NodeJS</span></h4>
+        <p>JSON routing, Express server</p>
+      </div>
+
+      <div class="module-item" data-module="php-server">
+        <h4>PHP & Database <span class="module-tag advanced">PHP</span></h4>
+        <p>User sessions, inputs, SQL</p>
+      </div>
+    </aside>
+
+    <!-- Content and Sandbox Code Editor -->
+    <main class="classroom-content">
+      
+      <!-- Module Lesson Panel -->
+      <section class="glass-panel" style="padding: 2rem;">
+        <h2 id="lesson-title">Loading Lesson...</h2>
+        <div id="lesson-body" style="color: var(--text-secondary); margin-top: 1rem; font-size: 1rem;">
+          Select a module from the sidebar to begin.
+        </div>
+      </section>
+
+      <!-- Code Sandbox Panel -->
+      <section class="glass-panel sandbox">
+        <div class="sandbox-header">
+          <div class="sandbox-title">💻 Live Code Sandbox (Python Engine)</div>
+          <button id="run-btn" class="btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">⚡ Run Code</button>
+        </div>
+
+        <div class="editor-wrapper">
+          <textarea id="code-editor" class="code-editor" spellcheck="false" autocomplete="off" placeholder="# Write your python code here..."></textarea>
+        </div>
+
+        <div class="sandbox-console">
+          <div class="console-title">Execution Console Output</div>
+          <div id="console-output" class="console-output">Press 'Run Code' to execute. Console output will appear here.</div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/classroom.js"></script>
+  <!-- React.js Loader CDN Dependency and Component Script -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="js/react-loader.js"></script>
+</body>
+</html>
